@@ -1,0 +1,30 @@
+{
+  "snippet": {
+    "name": "load-indicator",
+    "description": "Load Indicator",
+    "slug": "dds-react/load-indicator"
+  },
+  "template": "dds-react",
+  "main": "/App.js",
+  "environment": "create-react-app",
+  "files": {
+    "/styles.css": {
+      "file": "styles.css"
+    },
+    "/styles.scss": {
+      "file": "styles.scss"
+    },
+    "/App.js": {
+      "file": "App.js"
+    },
+    "/index.js": {
+      "file": "index.js"
+    },
+    "/public/index.html": {
+      "file": "public/index.html"
+    },
+    "/package.json": {
+      "file": "$package.json"
+    }
+  }
+}
