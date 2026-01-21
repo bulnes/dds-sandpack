@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# DDS Files (gerado automaticamente)
+src/dds-files.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -1,0 +1,28 @@
+{
+    "name": "@dds/react",
+    "author": "DellDesignSystem@Dell.com",
+    "license": "MIT",
+    "private": false,
+    "version": "2.19.0",
+    "type": "module",
+    "main": "./index.umd.cjs",
+    "module": "./index.js",
+    "exports": {
+        ".": {
+            "import": "./index.js",
+            "require": "./index.umd.cjs",
+            "types": "./index.d.ts"
+        },
+        "./css/dds-main.css": "./css/dds-main.css",
+        "./css/dds-reboot.css": "./css/dds-reboot.css",
+        "./css/dds-fonts.css": "./css/dds-fonts.css",
+        "./css/dds-icons.css": "./css/dds-icons.css",
+        "./css/dds-helpers.css": "./css/dds-helpers.css",
+        "./css/dds-templates.css": "./css/dds-templates.css",
+        "./css/dds-components.css": "./css/dds-components.css"
+    },
+    "peerDependencies": {
+        "react": "^16 || ^17 || ^18 || ^19",
+        "react-dom": "^16 || ^17 || ^18 || ^19"
+    }
+}
